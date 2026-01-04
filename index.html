@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tech.Care - HealthCare Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Top Navigation Bar -->
+    <header class="header">
+        <div class="header-content">
+            <div class="logo">
+                <img src="techcarelogo.png" alt="Tech.Care Logo" class="logo-image">
+            </div>
+            <nav class="navigation">
+                <a href="#" class="nav-item"><img src="home.png" alt=""> Overview</a>
+                <a href="#" class="nav-item active"> <img src="patient.png" alt=""> Patients</a>
+                <a href="#" class="nav-item"> <img src="calendar.png" alt="">Schedule</a>
+                <a href="#" class="nav-item"><img src="chat.png" alt="">Message</a>
+                <a href="#" class="nav-item"><img src="creditcard.png" alt="">Transactions</a>
+            </nav>
+            <div class="user-profile">
+                <div class="profile-info">
+                    <img src="seniord.png" alt="Dr. Jose Simmons" class="profile-avatar-small">
+                    <div class="profile-details">
+                        <div class="profile-name">Dr. Jose Simmons</div>
+                        <div class="profile-title">General Practitioner</div>
+                    </div>
+                </div>
+                <button class="icon-button settings-icon" aria-label="Settings"><img src="setting.png" alt=""></button>
+                <button class="icon-button more-icon" aria-label="More options"><img src="more.png" alt=""></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+        <!-- Left Sidebar - Patients List -->
+        <aside class="patients-sidebar">
+            <div class="patients-header">
+                <h2>Patients</h2>
+                <button class="search-icon" aria-label="Search patients"><img src="search.png" alt=""></button>
+            </div>
+            <div class="patients-list">
+                <div class="patient-item" data-patient-id="Emily-williams">
+                    <div class="patient-avatar"><img src="Emilw.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Emily Williams</div>
+                        <div class="patient-details">Female, 18</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item" data-patient-id="Ryan-johnson">
+                    <div class="patient-avatar"><img src="RyanJ.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Ryan Johnson</div>
+                        <div class="patient-details">Male, 45</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item" data-patient-id="Brandon-mitchell">
+                    <div class="patient-avatar"><img src="Brandon.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Brandon Mitchell</div>
+                        <div class="patient-details">Male, 36</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item active" data-patient-id="jessica-taylor">
+                    <div class="patient-avatar"><img src="patientsm.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Jessica Taylor</div>
+                        <div class="patient-details">Female, 28</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item" data-patient-id="Samantha-johnson">
+                    <div class="patient-avatar"><img src="SamanthaJ.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Samantha Johnson</div>
+                        <div class="patient-details">Female, 56</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item" data-patient-id="Ashley-martinez">
+                    <div class="patient-avatar"><img src="asleym.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Ashley Martinez</div>
+                        <div class="patient-details">Female, 54</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item" data-patient-id="Olivia-brown">
+                    <div class="patient-avatar"><img src="olivia.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Olivia Brown</div>
+                        <div class="patient-details">Female, 32</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item " data-patient-id="Tyler-davis">
+                    <div class="patient-avatar"><img src="tylored.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Tyler Davis</div>
+                        <div class="patient-details">Male, 19</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item" data-patient-id="Kevin-anderson">
+                    <div class="patient-avatar"><img src="kevin.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Kevin Anderson</div>
+                        <div class="patient-details">Male, 30</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item" data-patient-id="Dylan-thompsan">
+                    <div class="patient-avatar"><img src="dylan.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Dylan Thompson</div>
+                        <div class="patient-details">Male, 36</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item" data-patient-id="Nathan-Evans">
+                    <div class="patient-avatar"><img src="nathan.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Nathan Evans</div>
+                        <div class="patient-details">Male, 58</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+                <div class="patient-item" data-patient-id="Mike-Nolan">
+                    <div class="patient-avatar"><img src="mike.png" alt=""></div>
+                    <div class="patient-info">
+                        <div class="patient-name">Mike Nolan</div>
+                        <div class="patient-details">Male, 31</div>
+                    </div>
+                    <button class="patient-menu" aria-label="Patient menu options"><img src="more_horiz.png" alt=""></button>
+                </div>
+            </div>
+        </aside>
+
+        <!-- Center Content Area -->
+        <section class="content-area">
+            <!-- Diagnosis History Section -->
+            <div class="diagnosis-history-card">
+                <h2 class="section-title">Diagnosis History</h2>
+                
+                <!-- Blood Pressure Chart -->
+                <div class="blood-pressure-chart">
+                    <div class="chart-header">
+                        <h3>Blood Pressure</h3>
+                        <select class="time-period" id="timePeriod" aria-label="Select time period">
+                            <option value="6months">Last 6 months</option>
+                            <option value="1years">Last 1 years</option>
+                        </select>
+                    </div>
+                    <div class="chart-wrapper">
+                        <div class="chart-container">
+                            <canvas id="bloodPressureChart"></canvas>
+                        </div>
+                        <div class="chart-legend">
+                            <div class="legend-item">
+                                <div class="legend-header">
+                                    <span class="legend-color systolic"></span>
+                                    <span class="legend-label-text">Systolic</span>
+                                </div>
+                                <div class="legend-value-large" id="systolicValue">160</div>
+                                <div class="legend-status-with-icon">
+                                    <span class="status-icon higher">▲</span>
+                                    <span class="legend-status" id="systolicStatus">Higher than Average</span>
+                                </div>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-header">
+                                    <span class="legend-color diastolic"></span>
+                                    <span class="legend-label-text">Diastolic</span>
+                                </div>
+                                <div class="legend-value-large" id="diastolicValue">78</div>
+                                <div class="legend-status-with-icon">
+                                    <span class="status-icon lower">▼</span>
+                                    <span class="legend-status" id="diastolicStatus">Lower than Average</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vital Signs Cards -->
+                <div class="vital-signs">
+                    <div class="vital-card respiratory">
+                        <div class="vital-icon-wrapper">
+                            <div class="vital-icon respiratory-icon"><img src="respiratory rate.png" alt=""></div>
+                        </div>
+                        <div class="vital-content">
+                            <div class="vital-label">Respiratory Rate</div>
+                            <div class="vital-value" id="respiratoryRate">20 bpm</div>
+                            <div class="vital-status normal" id="respiratoryStatus">Normal</div>
+                        </div>
+                    </div>
+                    <div class="vital-card temperature">
+                        <div class="vital-icon-wrapper">
+                            <div class="vital-icon temperature-icon"><img src="temperature.png" alt=""></div>
+                        </div>
+                        <div class="vital-content">
+                            <div class="vital-label">Temperature</div>
+                            <div class="vital-value" id="temperature">98.6°F</div>
+                            <div class="vital-status normal" id="temperatureStatus">Normal</div>
+                        </div>
+                    </div>
+                    <div class="vital-card heart-rate">
+                        <div class="vital-icon-wrapper">
+                            <div class="vital-icon heart-icon"><img src="HeartBPM.png" alt=""></div>
+                        </div>
+                        <div class="vital-content">
+                            <div class="vital-label">Heart Rate</div>
+                            <div class="vital-value" id="heartRate">78 bpm</div>
+                            <div class="vital-status normal" id="heartRateStatus">Normal</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Diagnostic List Section -->
+            <div class="diagnostic-list-card">
+                <h2 class="section-title">Diagnostic List</h2>
+                <table class="diagnostic-table">
+                    <thead>
+                        <tr>
+                            <th>Problem/Diagnosis</th>
+                            <th>Description</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="diagnosticTableBody">
+                        <!-- Will be by API -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Right Sidebar - Patient Details & Lab Results -->
+        <aside class="patient-details-sidebar">
+            <!-- Patient Details Card -->
+            <div class="patient-details-card">
+                <div class="patient-avatar-large"><img src="patientimg.png" alt=""></div>
+                <h2 class="patient-name-large" id="patientName">Jessica Taylor</h2>
+                <div class="patient-info-list">
+                    <div class="info-item">
+                        <span class="info-icon"><img src="BirthIcon.png" alt=""></span>
+                        <div class="info-content">
+                            <div class="info-label">Date Of Birth</div>
+                            <div class="info-value" id="dateOfBirth">August 23, 1996</div>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon"><img src="Female.png" alt=""></span>
+                        <div class="info-content">
+                            <div class="info-label">Gender</div>
+                            <div class="info-value" id="gender">Female</div>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon"><img src="PhoneIcon.png" alt=""></span>
+                        <div class="info-content">
+                            <div class="info-label">Contact Info</div>
+                            <div class="info-value" id="contactInfo">(415) 555-1234</div>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon"><img src="PhoneIcon.png" alt=""></span>
+                        <div class="info-content">
+                            <div class="info-label">Emergency Contacts</div>
+                            <div class="info-value" id="emergencyContact">(415) 555-5678</div>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-icon"><img src="insurrance.png" alt=""></span>
+                        <div class="info-content">
+                            <div class="info-label">Insurance Provider</div>
+                            <div class="info-value" id="insuranceProvider">Sunrise Health Assurance</div>
+                        </div>
+                    </div>
+                </div>
+                <button class="show-all-btn">Show All Information</button>
+            </div>
+
+            <!-- Lab Results Section -->
+            <div class="lab-results-card">
+                <h2 class="section-title">Lab Results</h2>
+                <ul class="lab-results-list" id="labResultsList">
+                    <!-- Will be populated by API -->
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

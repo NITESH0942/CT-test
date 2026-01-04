@@ -1,0 +1,21 @@
+<svg width="140" height="40" viewBox="0 0 140 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+    <!-- Logo Icon -->
+    <g>
+        <path d="M0 0H20V20H0V0Z" fill="#00E676"/>
+        <path d="M20 0H40V20H20V0Z" fill="#00BCD4"/>
+        <path d="M0 20H20V40H0V20Z" fill="#0277BD"/>
+        <path d="M20 20H40V40H20V20Z" fill="#4FC3F7"/>
+    </g>
+    <!-- Tech.Care Text -->
+    <text x="50" y="26" font-family="Arial, sans-serif" font-size="20" font-weight="bold" fill="#00695C">
+        Tech<tspan fill="#00E676">.</tspan>Care
+    </text>
+</svg>
+
+
+
+
+
+
+
+
